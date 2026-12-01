@@ -8,7 +8,7 @@
 
 O **Finanza** é um sistema de controle financeiro desenvolvido para ajudar na organização das finanças pessoais. Através dele, é possível cadastrar clientes, registrar receitas e despesas e acompanhar as informações financeiras.
 
-O projeto foi criado como parte de um trabalho avaliativo de POO, utilizando os conhecimentos adquiridos durante as aulas.
+O projeto foi criado como parte de um trabalho avaliativo de POO, utilizando os conhecimentos adquiridos durante as aulas do professor Alan.
 
 ---
 
@@ -58,8 +58,6 @@ Utilizado para proteger as senhas dos clientes, transformando-as em hash antes d
 
 ## Principais Funcionalidades:
 
-O sistema possui duas áreas principais:
-
 ### Gerenciamento de Clientes:
 
 - Cadastro de novos clientes.
@@ -75,3 +73,5 @@ O sistema possui duas áreas principais:
 - Atualização de transações.
 - Exclusão de registros.
 
+### Data da entrega: 
+02/12/2026
