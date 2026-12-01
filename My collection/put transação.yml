@@ -1,0 +1,25 @@
+info:
+  name: put transação
+  type: http
+  seq: 1
+
+http:
+  method: PUT
+  url: http://localhost:3333/paginaDeTransacao/1
+  body:
+    type: json
+    data: |-
+      {
+      "descricao" : "contaDeLuz",
+      "tipo" : "despesa",
+      "valor" : "170",
+      "data" : "2026/11/11"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

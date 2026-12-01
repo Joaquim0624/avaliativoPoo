@@ -1,0 +1,24 @@
+info:
+  name: post cliente
+  type: http
+
+http:
+  method: POST
+  url: http://localhost:3333/paginaDoCliente
+  body:
+    type: json
+    data: |-
+      {
+        "nome" : "Maria Nivia de Oliveira Lino",
+        "email" : "mlino2604@gmail.com", 
+        "senha" : "mlino2604", 
+        "saldo" : "1.790"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

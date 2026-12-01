@@ -17,8 +17,9 @@ transacoesRouter.post("/paginaDeTransacao", (req, res) => {
 });
 
 
-transacoesRouter.put("/paginaDeTransacao", (req, res) => {
-  const {descricao, tipo, valor, data, id} = req.body;
+transacoesRouter.put("/paginaDeTransacao/:id", (req, res) => {
+  const { id } = req.params;
+  const {descricao, tipo, valor, data} = req.body;
 
   conn.query(`update transacoes set descricao='${descricao}', tipo='${tipo}', valor='${valor}', data='${data}' where id=${id}`, (err, result) =>{
     if (err) {
@@ -46,9 +47,24 @@ transacoesRouter.get("/paginaDeTransacao", (req, res) => {
   );
 });
 
+transacoesRouter.get("/paginaDeTransacao/:id", (req, res) => {
+  const { id } = req.params;
 
-transacoesRouter.delete("/paginaDeTransacao", (req, res) => {
-  const { id } = req.body;
+  conn.query(
+    `select * from transacoes where id = '${id}'`,
+    (err, result) => {
+      if (err) {
+        console.log("Erro ao buscar transação", err);
+      } else {
+        res.json(result);
+      }
+    }
+  );
+});
+
+
+transacoesRouter.delete("/paginaDeTransacao/:id", (req, res) => {
+  const { id } = req.params;
 
   conn.query(
     `delete from transacoes where id=${id}`,
