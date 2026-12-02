@@ -1,20 +1,21 @@
 import express from "express";
 import clientesRouter from "./routers/clientes.js";
-import { transacoesRouter } from "./routers/transacoes.js";
-
+import transacoesRouter from "./routers/transacoes.js";
 
 const app = express();
 app.use(express.json());
 
 app.use(express.static("src/public"));
 
-app.use(clientesRouter)
-app.use(transacoesRouter)
+
+app.use("/api/clientes", clientesRouter);
+app.use("/api/transacoes", transacoesRouter);
 
 app.get("/", (req, res) => {
-    res.json("Tudo nos conformes!");
+  res.json({ mensagem: "Tudo nos conformes!" });
 });
 
-app.listen(3333, () => {
-    console.log("Server is running on door ?.");
+const PORT = 3333;
+app.listen(PORT, () => {
+  console.log(`Server is running on port ${PORT}`);
 });
