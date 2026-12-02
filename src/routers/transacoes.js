@@ -79,4 +79,4 @@ transacoesRouter.delete("/paginaDeTransacao/:id", (req, res) => {
     }
   );
 });
-export {transacoesRouter};
+export default transacoesRouter;
