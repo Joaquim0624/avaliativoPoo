@@ -30,29 +30,19 @@ Entre suas principais funções estão:
 
 Para desenvolver o projeto, utilizamos algumas tecnologias que trabalham juntas para o funcionamento do sistema.
 
-### JavaScript:
+### JavaScript
 
-É a principal linguagem utilizada no projeto, responsável pelas funções e pela lógica do sistema.
+### Node.js
 
-### Node.js:
+### Express.js
 
-Permite executar o JavaScript fora do navegador e foi utilizado para rodar nosso servidor.
+### MySQL
 
-### Express.js:
+### MySQL2
 
-Utilizado para criar e organizar as rotas responsáveis pelas operações do sistema.
+### Bcrypt
 
-### MySQL:
-
-É o banco de dados que utilizamos para armazenar as informações dos clientes e das movimentações financeiras.
-
-### MySQL2:
-
-Biblioteca responsável por conectar o JavaScript ao banco de dados MySQL.
-
-### Bcrypt:
-
-Utilizado para proteger as senhas dos clientes, transformando-as em hash antes de armazená-las.
+### AwesomeAPI
 
 ---
 
@@ -74,4 +64,4 @@ Utilizado para proteger as senhas dos clientes, transformando-as em hash antes d
 - Exclusão de registros.
 
 ### Data da entrega: 
-02/12/2026
+08/12/2026
